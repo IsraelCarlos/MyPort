@@ -1,0 +1,195 @@
+{
+  "profile": {
+    "name": "Israel Carlos",
+    "title": "SAP Developer & Arquiteto de Soluções",
+    "subtitle": "10+ anos transformando processos corporativos com tecnologia SAP",
+    "location": "São Paulo, Brasil",
+    "email": "israelcarlossf@email.com",
+    "linkedin": "https://linkedin.com/in/israelcarlos",
+    "github": "https://github.com/israelcarlos",
+    "available": true,
+    "avatarInitials": "RM",
+    "abapCode": "METHOD transform_business.\n  DATA: lv_solution TYPE string.\n  lv_solution = me->create_value(\n    iv_problem = iv_challenge\n    iv_passion = abap_true\n  ).\n  RETURN lv_solution.\nENDMETHOD."
+  },
+  "about": {
+    "description": "Especialista SAP com sólida experiência em desenvolvimento ABAP, SAP Fiori e SAP Business Technology Platform. Apaixonado por criar soluções elegantes para problemas complexos de negócio, conectando tecnologia de ponta às necessidades reais das empresas.",
+    "highlights": [
+      { "icon": "sap-icon://collaborate", "value": "50+", "label": "Projetos Entregues" },
+      { "icon": "sap-icon://company-view", "value": "15+", "label": "Clientes Atendidos" },
+      { "icon": "sap-icon://learning-assistant", "value": "10+", "label": "Anos de Experiência" },
+      { "icon": "sap-icon://certificate", "value": "8", "label": "Certificações SAP" }
+    ]
+  },
+  "skills": [
+    {
+      "category": "ABAP & Core",
+      "color": "#009DE0",
+      "items": [
+        { "name": "ABAP OO", "level": 95 },
+        { "name": "ABAP RESTful (RAP)", "level": 90 },
+        { "name": "CDS Views", "level": 88 },
+        { "name": "BAPI / RFC / IDoc", "level": 92 },
+        { "name": "SmartForms / Adobe Forms", "level": 85 }
+      ]
+    },
+    {
+      "category": "SAP Fiori & UI",
+      "color": "#00B4D8",
+      "items": [
+        { "name": "SAP Fiori Elements", "level": 90 },
+        { "name": "SAPUI5 / OpenUI5", "level": 88 },
+        { "name": "OData Services", "level": 87 },
+        { "name": "JavaScript / TypeScript", "level": 80 },
+        { "name": "SAP Build Apps", "level": 75 }
+      ]
+    },
+    {
+      "category": "SAP BTP & Cloud",
+      "color": "#7B2FBE",
+      "items": [
+        { "name": "SAP BTP (Cloud Foundry)", "level": 85 },
+        { "name": "SAP Integration Suite", "level": 82 },
+        { "name": "SAP HANA / CDS", "level": 88 },
+        { "name": "SAP Build Process Automation", "level": 78 },
+        { "name": "SAP Analytics Cloud", "level": 70 }
+      ]
+    },
+    {
+      "category": "Módulos SAP",
+      "color": "#00C896",
+      "items": [
+        { "name": "FI / CO", "level": 85 },
+        { "name": "MM / WM", "level": 80 },
+        { "name": "SD", "level": 78 },
+        { "name": "PP", "level": 72 },
+        { "name": "HR / HCM", "level": 68 }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "p1",
+      "title": "Portal de Compras Fiori",
+      "category": "SAP Fiori",
+      "description": "Desenvolvimento de aplicação Fiori para automação do processo de requisição e aprovação de compras, integrando com módulo MM e workflow SAP. Redução de 60% no tempo de aprovação.",
+      "technologies": ["SAPUI5", "OData", "ABAP RAP", "MM", "Workflow"],
+      "highlight": "60% mais rápido",
+      "icon": "sap-icon://cart",
+      "color": "#009DE0"
+    },
+    {
+      "id": "p2",
+      "title": "Dashboard Financeiro BTP",
+      "category": "SAP BTP",
+      "description": "Solução cloud-native no SAP BTP com integração ao SAP Analytics Cloud para visualização em tempo real de KPIs financeiros. Consolidação de dados de 3 sistemas legados.",
+      "technologies": ["SAP BTP", "SAP Analytics Cloud", "HANA", "Integration Suite", "FI/CO"],
+      "highlight": "3 sistemas integrados",
+      "icon": "sap-icon://bar-chart",
+      "color": "#7B2FBE"
+    },
+    {
+      "id": "p3",
+      "title": "Migração S/4HANA",
+      "category": "S/4HANA",
+      "description": "Liderança técnica na migração de ECC 6.0 para S/4HANA 2023, incluindo adaptação de 200+ programas ABAP, validação de CDS Views e testes de regressão completos.",
+      "technologies": ["S/4HANA", "ABAP OO", "CDS Views", "FIORI", "SUM Tool"],
+      "highlight": "200+ programas migrados",
+      "icon": "sap-icon://cloud-sync",
+      "color": "#00C896"
+    },
+    {
+      "id": "p4",
+      "title": "Integração EDI Varejo",
+      "category": "Integração",
+      "description": "Implementação de integração EDI com principais redes varejistas do Brasil usando SAP Integration Suite. Processamento de 10.000+ documentos por dia com 99.9% de disponibilidade.",
+      "technologies": ["Integration Suite", "IDoc", "EDI", "ABAP", "SD"],
+      "highlight": "10k docs/dia",
+      "icon": "sap-icon://connected",
+      "color": "#FF6B35"
+    },
+    {
+      "id": "p5",
+      "title": "App Mobile Inventário",
+      "category": "SAP Fiori",
+      "description": "Aplicação Fiori mobile-first para gestão de inventário em armazém com leitura de código de barras, integração WM/EWM e funcionamento offline com sincronização automática.",
+      "technologies": ["SAPUI5", "SAP Mobile Services", "WM/EWM", "OData", "Offline"],
+      "highlight": "Mobile-first + Offline",
+      "icon": "sap-icon://inventory",
+      "color": "#00B4D8"
+    },
+    {
+      "id": "p6",
+      "title": "Robô RPA Faturamento",
+      "category": "SAP BTP",
+      "description": "Automação do processo de faturamento com SAP Build Process Automation, eliminando entrada manual de dados e reduzindo erros em 95%. Integração com sistemas de clientes via API.",
+      "technologies": ["SAP Build Process Automation", "RPA", "REST API", "SD", "FI"],
+      "highlight": "95% menos erros",
+      "icon": "sap-icon://robot",
+      "color": "#E63946"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "SAP Certified Development Associate",
+      "subtitle": "ABAP with SAP NetWeaver",
+      "year": "2023",
+      "badge": "C_TAW12_750",
+      "color": "#009DE0"
+    },
+    {
+      "name": "SAP Certified Development Associate",
+      "subtitle": "SAP Fiori Application Developer",
+      "year": "2023",
+      "badge": "C_FIORDEV_22",
+      "color": "#00B4D8"
+    },
+    {
+      "name": "SAP Certified Technology Associate",
+      "subtitle": "SAP BTP Integration Suite",
+      "year": "2022",
+      "badge": "C_TS410_2022",
+      "color": "#7B2FBE"
+    },
+    {
+      "name": "SAP Certified Technology Associate",
+      "subtitle": "SAP HANA 2.0",
+      "year": "2022",
+      "badge": "C_HANATEC_18",
+      "color": "#00C896"
+    },
+    {
+      "name": "SAP Certified Application Associate",
+      "subtitle": "SAP S/4HANA Cloud, Finance",
+      "year": "2021",
+      "badge": "C_S4FCF_2021",
+      "color": "#FF6B35"
+    },
+    {
+      "name": "SAP Certified Development Specialist",
+      "subtitle": "ABAP for SAP HANA 2.0",
+      "year": "2021",
+      "badge": "E_HANAAW_18",
+      "color": "#E63946"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior SAP Developer",
+      "company": "Accenture Brasil",
+      "period": "2021 — Presente",
+      "description": "Liderança técnica em projetos S/4HANA para clientes do setor de manufatura e varejo."
+    },
+    {
+      "role": "SAP ABAP Developer",
+      "company": "Stefanini Group",
+      "period": "2018 — 2021",
+      "description": "Desenvolvimento de soluções ABAP OO e Fiori para clientes dos setores financeiro e logístico."
+    },
+    {
+      "role": "SAP Junior Developer",
+      "company": "Totvs",
+      "period": "2015 — 2018",
+      "description": "Início de carreira com foco em customizações ABAP, relatórios e formulários SAP."
+    }
+  ]
+}

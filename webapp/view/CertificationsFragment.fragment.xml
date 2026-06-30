@@ -1,0 +1,21 @@
+<core:FragmentDefinition xmlns="sap.m"
+  xmlns:core="sap.ui.core">
+
+  <HBox class="certCard" alignItems="Center" style="--cert-color:{cert>color}">
+    <VBox class="certBadgeWrap">
+      <VBox class="certBadge" style="background:{cert>color}22;border-color:{cert>color}">
+        <core:Icon src="sap-icon://certificate" class="certIcon" style="color:{cert>color}"/>
+      </VBox>
+    </VBox>
+    <VBox class="certInfo">
+      <Text text="{cert>name}" class="certName"/>
+      <Text text="{cert>subtitle}" class="certSubtitle"/>
+      <HBox alignItems="Center" class="certMeta">
+        <Text text="{cert>badge}" class="certBadgeCode" style="color:{cert>color}"/>
+        <Text text=" · " class="certDot"/>
+        <Text text="{cert>year}" class="certYear"/>
+      </HBox>
+    </VBox>
+  </HBox>
+
+</core:FragmentDefinition>

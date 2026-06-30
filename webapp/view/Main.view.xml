@@ -1,0 +1,114 @@
+<mvc:View controllerName="sap.devs.myport.controller.Main"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:l="sap.ui.layout">
+    <Page id="mainPage" showHeader="false" backgroundDesign="Transparent" class="portfolioPage">
+
+        <content>
+            <!-- ═══ NAV ═══ -->
+            <!-- <Bar class="portfolioNav" id="portfolioNav">
+                <contentLeft>
+                    <Text text="&lt;RM /&gt;" class="navLogo"/>
+                </contentLeft>
+                <contentRight>
+                    <Button text="Sobre" class="navBtn" press="onNavPress" />
+                    <Button text="Skills" class="navBtn" press="onNavPress" />
+                    <Button text="Projetos" class="navBtn" press="onNavPress" />
+                    <Button text="Certificações" class="navBtn" press="onNavPress" />
+                    <Button text="Contato" class="navBtn navBtnPrimary" press="onNavPress" />
+                </contentRight>
+            </Bar> -->
+
+            <!-- ═══ HERO ═══ -->
+            <core:HTML id="heroSection" content="&lt;div class='hero-placeholder'&gt;&lt;/div&gt;"/>
+
+            <!-- ═══ ABOUT ═══ -->
+            <VBox id="aboutSection" class="section sectionAbout">
+                <HBox class="sectionHeader">
+                    <VBox>
+                        <Text text="// sobre mim" class="sectionEyebrow"/>
+                        <Title text="Quem sou eu" class="sectionTitle"/>
+                    </VBox>
+                </HBox>
+
+                <l:Grid defaultSpan="XL6 L6 M12 S12" class="aboutGrid">
+                    <l:content>
+
+                        <VBox class="aboutText">
+                            <Text text="{/about/description}" class="bodyText"/>
+
+                            <VBox class="experienceTimeline">
+                                <core:Fragment fragmentName="sap.devs.myport.view.ExperienceFragment" />
+                            </VBox>
+                        </VBox>
+
+                        <VBox class="aboutStats">
+                            <core:Fragment fragmentName="sap.devs.myport.view.StatsFragment" />
+                        </VBox>
+
+                    </l:content>
+                </l:Grid>
+            </VBox>
+
+            <!-- ═══ SKILLS ═══ -->
+            <VBox id="skillsSection" class="section sectionDark">
+                <HBox class="sectionHeader">
+                    <VBox>
+                        <Text text="// Especialidades" class="sectionEyebrow"/>
+                        <Title text="Stack Técnica" class="sectionTitle"/>
+                    </VBox>
+                </HBox>
+
+                <l:Grid defaultSpan="XL3 L6 M6 S12" class="skillsGrid">
+                    <l:content>
+                        <core:Fragment fragmentName="sap.devs.myport.view.SkillsFragment" />
+                    </l:content>
+                </l:Grid>
+            </VBox>
+
+            <!-- ═══ PROJECTS ═══ -->
+            <VBox id="projectsSection" class="section">
+                <HBox class="sectionHeader">
+                    <VBox>
+                        <Text text="// Trabalhos" class="sectionEyebrow"/>
+                        <Title text="Projetos em Destaque" class="sectionTitle"/>
+                    </VBox>
+                </HBox>
+
+                <l:Grid defaultSpan="XL4 L6 M12 S12" class="projectsGrid">
+                    <l:content>
+                        <core:Fragment fragmentName="sap.devs.myport.view.ProjectsFragment" />
+                    </l:content>
+                </l:Grid>
+            </VBox>
+
+            <!-- ═══ CERTIFICATIONS ═══ -->
+            <VBox id="certificationsSection" class="section sectionDark">
+                <HBox class="sectionHeader">
+                    <VBox>
+                        <Text text="// credenciais" class="sectionEyebrow"/>
+                        <Title text="Certificações SAP" class="sectionTitle"/>
+                    </VBox>
+                </HBox>
+
+                <l:Grid defaultSpan="XL4 L6 M12 S12" class="certsGrid">
+                    <l:content>
+                        <core:Fragment fragmentName="sap.devs.myport.view.CertificationsFragment" />
+                    </l:content>
+                </l:Grid>
+            </VBox>
+
+            <!-- ═══ CONTACT ═══ -->
+            <VBox id="contactSection" class="section sectionContact">
+                <core:Fragment fragmentName="sap.devs.myport.view.ContactFragment" />
+            </VBox>
+
+            <!-- ═══ FOOTER ═══ -->
+            <VBox class="footer">
+                <Text text="Desenvolvido com OpenUI5 &amp; ❤️ — Rafael Mendes © 2024" class="footerText"/>
+            </VBox>
+
+        </content>
+    </Page>
+</mvc:View>

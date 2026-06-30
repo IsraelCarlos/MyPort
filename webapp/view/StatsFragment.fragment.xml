@@ -1,0 +1,14 @@
+<core:FragmentDefinition xmlns="sap.m"
+  xmlns:core="sap.ui.core">
+
+  <l:Grid xmlns:l="sap.ui.layout" defaultSpan="XL6 L6 M6 S6" class="statsGrid">
+    <l:content>
+      <VBox class="statCard" alignItems="Center">
+        <core:Icon src="{stat>icon}" class="statIcon"/>
+        <Title text="{stat>value}" class="statValue"/>
+        <Text text="{stat>label}" class="statLabel"/>
+      </VBox>
+    </l:content>
+  </l:Grid>
+
+</core:FragmentDefinition>

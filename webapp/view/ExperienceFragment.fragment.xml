@@ -1,0 +1,18 @@
+<core:FragmentDefinition xmlns="sap.m"
+  xmlns:core="sap.ui.core">
+
+  <VBox class="timelineWrap">
+    <HBox class="timelineItem" alignItems="Start">
+      <VBox class="timelineLine">
+        <VBox class="timelineDot"/>
+      </VBox>
+      <VBox class="timelineContent">
+        <Title text="{exp>role}" class="expRole"/>
+        <Text text="{exp>company}" class="expCompany"/>
+        <Text text="{exp>period}" class="expPeriod"/>
+        <Text text="{exp>description}" class="expDesc"/>
+      </VBox>
+    </HBox>
+  </VBox>
+
+</core:FragmentDefinition>

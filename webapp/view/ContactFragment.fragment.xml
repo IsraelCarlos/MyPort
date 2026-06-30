@@ -1,0 +1,39 @@
+<core:FragmentDefinition
+  xmlns="sap.m"
+  xmlns:core="sap.ui.core">
+
+  <VBox class="contactInner" alignItems="Center">
+    <Text text="// contato" class="sectionEyebrow" textAlign="Center"/>
+    <Title text="Vamos Trabalhar Juntos?" class="sectionTitle contactTitle" textAlign="Center"/>
+    <Text text="Estou disponível para projetos SAP, consultoria técnica e oportunidades desafiadoras." class="contactSubtext" textAlign="Center"/>
+
+    <HBox class="contactCards" wrap="Wrap" justifyContent="Center">
+      <VBox class="contactCard" alignItems="Center">
+        <core:Icon src="sap-icon://email" class="contactCardIcon"/>
+        <Text text="E-mail" class="contactCardLabel"/>
+        <Link text="{/profile/email}" href="mailto:{/profile/email}" class="contactCardValue"/>
+      </VBox>
+      <VBox class="contactCard" alignItems="Center">
+        <core:Icon src="sap-icon://world" class="contactCardIcon"/>
+        <Text text="LinkedIn" class="contactCardLabel"/>
+        <Link text="linkedin.com/in/israelcarlos" href="{/profile/linkedin}" target="_blank" class="contactCardValue"/>
+      </VBox>
+      <VBox class="contactCard" alignItems="Center">
+        <core:Icon src="sap-icon://source-code" class="contactCardIcon"/>
+        <Text text="GitHub" class="contactCardLabel"/>
+        <Link text="github.com/israelcarlos" href="{/profile/github}" target="_blank" class="contactCardValue"/>
+      </VBox>
+      <VBox class="contactCard" alignItems="Center">
+        <core:Icon src="sap-icon://map" class="contactCardIcon"/>
+        <Text text="Localização" class="contactCardLabel"/>
+        <Text text="{/profile/location}" class="contactCardValue"/>
+      </VBox>
+    </HBox>
+
+    <HBox class="availabilityBadge" alignItems="Center">
+      <VBox class="availDot"/>
+      <Text text="Disponível para novos projetos" class="availText"/>
+    </HBox>
+  </VBox>
+
+</core:FragmentDefinition>

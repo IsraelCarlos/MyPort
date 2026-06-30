@@ -1,0 +1,22 @@
+<core:FragmentDefinition xmlns="sap.m"
+  xmlns:core="sap.ui.core">
+
+  <VBox class="projectCard" style="--card-accent:{project>color}">
+    <VBox class="projectCardInner">
+      <HBox class="projectCardTop" justifyContent="SpaceBetween" alignItems="Start">
+        <core:Icon src="{project>icon}" class="projectIcon" style="color:{project>color}"/>
+        <Text text="{project>category}" class="projectCategory"/>
+      </HBox>
+      <Title text="{project>title}" class="projectTitle"/>
+      <Text text="{project>description}" class="projectDesc"/>
+      <HBox wrap="Wrap" class="projectTags">
+        <Text text="{tech}" class="techTag"/>
+      </HBox>
+      <HBox class="projectHighlight" alignItems="Center">
+        <core:Icon src="sap-icon://status-positive" class="highlightIcon" style="color:{project>color}"/>
+        <Text text="{project>highlight}" class="highlightText"/>
+      </HBox>
+    </VBox>
+  </VBox>
+
+</core:FragmentDefinition>

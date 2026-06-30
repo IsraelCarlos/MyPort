@@ -1,0 +1,18 @@
+<core:FragmentDefinition xmlns="sap.m"
+  xmlns:core="sap.ui.core">
+
+  <VBox class="skillCard">
+    <HBox class="skillCardHeader" alignItems="Center">
+      <VBox class="skillCategoryDot" style="background:{category>color}"/>
+      <Title text="{category>category}" class="skillCategoryTitle"/>
+    </HBox>
+    <VBox class="skillItem">
+      <HBox justifyContent="SpaceBetween" class="skillLabelRow">
+        <Text text="{skill>name}" class="skillName"/>
+        <Text text="{skill>level}%" class="skillPercent"/>
+      </HBox>
+      <core:HTML content="&lt;div class='skillBarTrack'&gt;&lt;div class='skillBarFill' style='width:{skill&gt;level}%;background:{category&gt;color}'&gt;&lt;/div&gt;&lt;/div&gt;"/>
+    </VBox>
+  </VBox>
+
+</core:FragmentDefinition>
